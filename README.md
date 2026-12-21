@@ -1,6 +1,6 @@
 # Laurent Ferreira
 
-**Analista de Infraestrutura e Segurança da Informação** · Campinas, SP, Brasil
+**Analista de Infraestrutura e Segurança da Informação** · SP, Brasil
 
 Engenheiro de Computação (UNIVESP) com atuação em infraestrutura e segurança:
 monitoramento e observabilidade em produção, administração de Google Workspace,
